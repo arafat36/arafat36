@@ -1,5 +1,4 @@
 - 👋 Hi, I’m @arafat36  
-- 👀 I’m interested in React & Frontend development
 
 
 <!---
